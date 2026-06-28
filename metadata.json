@@ -1,0 +1,6 @@
+{
+  "name": "AI Finance Tracker & Insights",
+  "description": "Full-stack AI financial transaction tracker with automated Pandas-style data cleaning, Gemini categorization engine, interactive dashboard, and financial advisor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
